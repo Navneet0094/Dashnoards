@@ -1,0 +1,23 @@
+{
+  "name": "ATM Dashboard Bold Contrast",
+  "dataColors": ["#00BFFF", "#FF6F61", "#FFD700", "#00C49F", "#7B61FF", "#FF8C00", "#C71585", "#20B2AA"],
+  "background": "#12122B",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#00BFFF",
+  "visualStyles": {
+    "*": {
+      "color": {
+        "solid": { "color": "#FFFFFF" }
+      },
+      "labelColor": {
+        "solid": { "color": "#CCCCCC" }
+      },
+      "titleText": {
+        "color": "#FFFFFF"
+      },
+      "background": {
+        "solid": { "color": "#1A1C32" }
+      }
+    }
+  }
+}
